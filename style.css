@@ -1,0 +1,14 @@
+/*style.css*/
+p{
+    color: rgb(86, 204, 224);
+    font-size: large;
+    border: 9px;
+}
+.heading-external{
+    color: brown;
+    border:2px solid pink ;
+    border-radius: 15px;
+}
+body{
+    background-image: url(ZCOER-Logo-1-scaled.jpg);
+}
